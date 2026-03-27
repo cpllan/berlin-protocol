@@ -1,0 +1,167 @@
+.testimonials-section {
+  background-color: #fcf9f8;
+  padding: 96px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.testimonials-container {
+  max-width: 1280px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+}
+
+.testimonials-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 60px;
+  color: #1c1b1b;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: -3px;
+  margin: 0;
+  line-height: 1;
+}
+
+.testimonials-title .highlight {
+  color: var(--color-primary);
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  width: 100%;
+}
+
+.testimonial-card {
+  background-color: white;
+  border-top: 4px solid var(--color-primary);
+  border-radius: 20px;
+  padding: 40px 32px 32px 32px;
+  box-shadow: 0px 20px 40px rgba(28,27,27,0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.testimonial-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stars-container {
+  display: flex;
+  gap: 4px;
+}
+
+.star-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.bottles-badge {
+  background-color: black;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.testimonial-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 17px;
+  color: #1c1b1b;
+  line-height: 1.6;
+  margin: 0;
+  flex: 1;
+}
+
+.testimonial-text p {
+  margin: 0 0 16px 0;
+}
+
+.testimonial-text p:last-child {
+  margin-bottom: 0;
+}
+
+.testimonial-text strong,
+.testimonial-text b {
+  font-weight: 700;
+  color: #1c1b1b;
+}
+
+.testimonial-user {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.user-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.user-name {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: #1c1b1b;
+  text-transform: uppercase;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.user-location {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: rgba(28,27,27,0.7);
+  margin: 0 0 4px 0;
+}
+
+.verified-purchase {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.verified-icon {
+  width: 12px;
+  height: 12px;
+}
+
+.verified-text {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 11px;
+  color: #16a34a;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .testimonials-title { font-size: 36px; letter-spacing: -1px; }
+  .testimonials-grid { grid-template-columns: 1fr; gap: 24px; }
+  .testimonials-section { padding: 48px 16px; }
+}

@@ -1,0 +1,214 @@
+.bonuses-section {
+  position: relative;
+  width: 100%;
+  padding: 96px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #151515;
+  overflow: hidden;
+}
+
+.bonuses-section::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(49, 48, 48, 0.97);
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+.bonuses-container {
+  max-width: 1280px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+  position: relative;
+  z-index: 2;
+}
+
+.bonuses-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.limited-time-offer {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  color: var(--color-primary);
+  font-size: 14px;
+  letter-spacing: 3.6px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.bonuses-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 60px;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: -3px;
+  line-height: 1.1;
+  margin: 0;
+  position: relative;
+}
+
+.bonuses-title .highlight {
+  color: var(--color-primary);
+}
+
+.bonuses-title-badge-bg {
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: white;
+  padding: 0 16px;
+  border-radius: 4px;
+  transform: rotate(-1deg);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.bonuses-grid {
+  display: flex;
+  gap: 48px;
+  width: 100%;
+  align-items: stretch;
+}
+
+.bonus-card {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 30px;
+  padding: 33px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  position: relative;
+}
+
+.bonus-image-wrapper {
+  height: 350px;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  background-color: #151515;
+  box-shadow: 0px 20px 40px rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bonus-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.bonus-badge {
+  position: absolute;
+  top: 12px;
+  right: -20px;
+  width: 140px;
+  height: 140px;
+  background-color: var(--color-primary);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  text-transform: uppercase;
+  z-index: 10;
+  box-shadow: 0px 10px 20px rgba(229,57,53,0.3);
+  text-align: center;
+}
+
+.bonus-badge-text-top {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.bonus-badge-number {
+  font-weight: 500;
+  font-size: 51px;
+  line-height: 1;
+  margin-top: 4px;
+}
+
+.bonus-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bonus-card-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: -0.6px;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.bonus-price {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.bonus-rrp {
+  font-family: 'Inter', sans-serif;
+  font-size: 21px;
+  color: white;
+  text-decoration: line-through;
+  opacity: 0.8;
+}
+
+.bonus-free {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  color: var(--color-primary);
+  text-shadow: 0px 0px 20px rgba(229,57,53,0.4);
+}
+
+.bonus-description {
+  font-family: 'Inter', sans-serif;
+  font-size: 19px;
+  color: white;
+  line-height: 1.5;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.bonus-description b, 
+.bonus-description strong {
+  font-weight: 700;
+  color: white;
+}
+
+.bonus-description u {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+@media (max-width: 768px) {
+  .bonuses-title { font-size: 36px; letter-spacing: -1px; }
+  .bonuses-grid { flex-direction: column; gap: 40px; }
+  .bonus-image-wrapper { height: auto; aspect-ratio: 1/1; }
+  .bonus-badge { width: 100px; height: 100px; right: -10px; top: 10px; }
+  .bonus-badge-number { font-size: 32px; }
+  .bonus-badge-text-top { font-size: 14px; }
+}

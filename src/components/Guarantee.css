@@ -1,0 +1,138 @@
+.guarantee-section {
+  position: relative;
+  width: 100%;
+  padding: 106px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #cf2728;
+  overflow: hidden;
+}
+
+.guarantee-bg-effect {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  pointer-events: none;
+}
+
+.guarantee-bg-image {
+  position: absolute;
+  top: -10%; left: -5%; width: 60%; height: 140%;
+  object-fit: cover;
+  opacity: 0.3;
+  mix-blend-mode: multiply;
+}
+
+.guarantee-bg-gradient {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to left, rgba(207,39,40,0) 18%, rgba(207,39,40,0) 30%, #cf2728 50%);
+}
+
+.guarantee-container {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  position: relative;
+  z-index: 2;
+  margin: 0 auto;
+}
+
+.guarantee-image-wrapper {
+  flex: 0.9;
+  position: relative;
+  height: 550px;
+  border-radius: 22px;
+  display: flex;
+}
+
+.guarantee-picture-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 22px;
+  overflow: hidden;
+  background-color: #151515;
+  position: relative;
+  box-shadow: 0px 20px 40px rgba(0,0,0,0.3);
+}
+
+.guarantee-picture {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.8;
+  transform: scale(1.1);
+}
+
+.guarantee-badge {
+  position: absolute;
+  top: 20px;
+  right: -50px;
+  width: 180px;
+  height: 180px;
+  z-index: 10;
+  filter: drop-shadow(0px 10px 20px rgba(0,0,0,0.4));
+}
+
+.guarantee-content {
+  flex: 1.1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: white;
+}
+
+.guarantee-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 0.95;
+  letter-spacing: -1.8px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.guarantee-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.guarantee-text p {
+  margin: 0 0 16px 0;
+}
+
+.guarantee-text p:last-child {
+  margin-bottom: 0;
+}
+
+.text-highlight-bg {
+  background-color: white;
+  color: #151515;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  display: inline-block;
+  margin: 4px 0 20px 0;
+}
+
+.text-bold {
+  font-weight: 700;
+}
+
+.text-underline {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+  .guarantee-container { flex-direction: column; gap: 40px; }
+  .guarantee-title { font-size: 36px; letter-spacing: -1px; }
+  .guarantee-image-wrapper { width: 100%; height: auto; aspect-ratio: 1/1; }
+  .guarantee-badge { width: 120px; height: 120px; right: -10px; top: -10px; }
+  .guarantee-section { padding: 48px 16px; }
+}
